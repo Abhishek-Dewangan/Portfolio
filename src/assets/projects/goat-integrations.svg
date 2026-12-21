@@ -1,0 +1,92 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071224"/>
+      <stop offset="1" stop-color="#0B1B34"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="80"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="180" cy="130" r="190" fill="#38BDF8" fill-opacity="0.18" filter="url(#blur)"/>
+  <circle cx="1040" cy="640" r="220" fill="#818CF8" fill-opacity="0.18" filter="url(#blur)"/>
+
+  <rect x="70" y="64" width="1060" height="622" rx="26" fill="#0A172B" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+  <rect x="70" y="64" width="1060" height="58" rx="26" fill="#FFFFFF" fill-opacity="0.04"/>
+  <circle cx="108" cy="93" r="7" fill="#F87171"/>
+  <circle cx="132" cy="93" r="7" fill="#FBBF24"/>
+  <circle cx="156" cy="93" r="7" fill="#34D399"/>
+  <rect x="190" y="82" width="240" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="962" y="80" width="134" height="26" rx="13" fill="url(#accent)"/>
+
+  <text x="110" y="162" fill="#F8FAFC" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700">Marketplace &amp; ERP Integration Hub</text>
+  <text x="110" y="190" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="14">Real-time sync across commerce channels, ads, ERP &amp; analytics</text>
+
+  <!-- Connection lines -->
+  <g stroke="#38BDF8" stroke-opacity="0.4" stroke-width="2.5" stroke-dasharray="7 7">
+    <line x1="360" y1="322" x2="520" y2="410"/>
+    <line x1="840" y1="322" x2="680" y2="410"/>
+    <line x1="360" y1="562" x2="520" y2="476"/>
+    <line x1="840" y1="562" x2="680" y2="476"/>
+  </g>
+
+  <!-- Central hub -->
+  <rect x="476" y="366" width="248" height="154" rx="24" fill="#0F2138" stroke="url(#accent)" stroke-width="2.5"/>
+  <circle cx="600" cy="414" r="24" fill="url(#accent)" fill-opacity="0.22"/>
+  <path d="M590 414 H610 M600 404 V424" stroke="#67E8F9" stroke-width="3" stroke-linecap="round"/>
+  <text x="600" y="466" text-anchor="middle" fill="#F8FAFC" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="700">UniCommerce ERP</text>
+  <text x="600" y="490" text-anchor="middle" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="12">Central sync engine</text>
+  <circle cx="704" cy="390" r="6" fill="#34D399"/>
+
+  <!-- Node cards -->
+  <g>
+    <rect x="132" y="252" width="256" height="124" rx="18" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="158" y="278" width="44" height="44" rx="12" fill="#F59E0B" fill-opacity="0.18"/>
+    <text x="180" y="307" text-anchor="middle" fill="#FCD34D" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="700">a</text>
+    <text x="216" y="296" fill="#F8FAFC" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600">Amazon SP-API</text>
+    <text x="216" y="318" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="12">Orders · Catalog · Inventory</text>
+    <rect x="158" y="342" width="84" height="22" rx="11" fill="#34D399" fill-opacity="0.16"/>
+    <text x="172" y="357" fill="#6EE7B7" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">Synced</text>
+  </g>
+  <g>
+    <rect x="812" y="252" width="256" height="124" rx="18" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="838" y="278" width="44" height="44" rx="12" fill="#38BDF8" fill-opacity="0.18"/>
+    <path d="M850 306 L860 292 L870 306 Z" fill="#7DD3FC"/>
+    <text x="896" y="296" fill="#F8FAFC" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600">Amazon Ads API</text>
+    <text x="896" y="318" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="12">Campaigns · Spend · Performance</text>
+    <rect x="838" y="342" width="84" height="22" rx="11" fill="#34D399" fill-opacity="0.16"/>
+    <text x="852" y="357" fill="#6EE7B7" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">Synced</text>
+  </g>
+  <g>
+    <rect x="132" y="500" width="256" height="124" rx="18" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="158" y="526" width="44" height="44" rx="12" fill="#818CF8" fill-opacity="0.2"/>
+    <circle cx="180" cy="548" r="11" fill="none" stroke="#A5B4FC" stroke-width="3"/>
+    <text x="216" y="544" fill="#F8FAFC" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600">Marketplace APIs</text>
+    <text x="216" y="566" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="12">Multi-channel order sync</text>
+    <rect x="158" y="590" width="100" height="22" rx="11" fill="#818CF8" fill-opacity="0.18"/>
+    <text x="172" y="605" fill="#C7D2FE" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">Auto-sync on</text>
+  </g>
+  <g>
+    <rect x="812" y="500" width="256" height="124" rx="18" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="838" y="526" width="44" height="44" rx="12" fill="#34D399" fill-opacity="0.18"/>
+    <path d="M850 558 V540 M860 558 V532 M870 558 V546" stroke="#6EE7B7" stroke-width="4" stroke-linecap="round"/>
+    <text x="896" y="544" fill="#F8FAFC" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600">Unified Analytics</text>
+    <text x="896" y="566" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="12">Sales · Inventory · Ads insights</text>
+    <rect x="838" y="590" width="100" height="22" rx="11" fill="#34D399" fill-opacity="0.16"/>
+    <text x="852" y="605" fill="#6EE7B7" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">Live data</text>
+  </g>
+
+  <rect x="472" y="566" width="256" height="52" rx="16" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <circle cx="500" cy="592" r="6" fill="#34D399"/>
+  <text x="516" y="588" fill="#F8FAFC" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600">All integrations healthy</text>
+  <text x="516" y="605" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="11">Orders, inventory &amp; ads in sync</text>
+</svg>

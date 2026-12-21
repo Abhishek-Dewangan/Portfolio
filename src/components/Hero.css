@@ -1,0 +1,465 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 138px 0 96px;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  align-items: center;
+  gap: 56px;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  border: 1px solid rgba(52, 211, 153, 0.25);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--accent);
+  margin-bottom: 22px;
+}
+
+.badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: pulseDot 2s ease-in-out infinite;
+}
+
+.hero-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+.hero-title {
+  font-size: clamp(2.35rem, 5.2vw, 4.1rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  margin-bottom: 16px;
+}
+
+.hero-role {
+  font-family: var(--font-heading);
+  font-size: clamp(1.15rem, 2.1vw, 1.55rem);
+  font-weight: 600;
+  color: var(--text-soft);
+  min-height: 1.7em;
+  margin-bottom: 18px;
+}
+
+.hero-role-text {
+  background: linear-gradient(120deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.type-cursor {
+  color: var(--accent);
+  margin-left: 2px;
+  animation: blink 0.95s steps(2, start) infinite;
+  font-weight: 400;
+}
+
+@keyframes blink {
+  to {
+    visibility: hidden;
+  }
+}
+
+.hero-subtitle {
+  max-width: 560px;
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  line-height: 1.75;
+  margin-bottom: 32px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.hero-socials {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 36px;
+}
+
+.hero-social-link {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text-soft);
+  font-size: 1.05rem;
+  transition: all 0.2s ease;
+}
+
+.hero-social-link:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  transform: translateY(-2px);
+}
+
+.hero-socials-divider {
+  width: 1px;
+  height: 22px;
+  background: var(--border-strong);
+  margin: 0 4px;
+}
+
+.hero-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  transition: color 0.2s ease;
+  word-break: break-word;
+}
+
+.hero-email:hover {
+  color: var(--accent);
+}
+
+.hero-stats {
+  display: flex;
+  gap: 38px;
+  padding-top: 26px;
+  border-top: 1px solid var(--border);
+  max-width: 540px;
+}
+
+.hero-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.hero-stat-value {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--text);
+}
+
+.hero-stat-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.hero-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-photo-wrap {
+  position: relative;
+  width: min(370px, 78vw);
+  aspect-ratio: 1;
+  animation: float 7s ease-in-out infinite;
+}
+
+.hero-glow {
+  position: absolute;
+  inset: -18%;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--accent-glow), transparent 68%);
+  filter: blur(28px);
+  z-index: 0;
+}
+
+.hero-photo-ring {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  padding: 7px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2) 55%, var(--accent-3));
+  box-shadow: 0 30px 80px -24px var(--accent-glow);
+}
+
+.hero-photo {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 7px solid var(--bg);
+  background: var(--bg-elevated);
+}
+
+.floating-badge {
+  position: absolute;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 13px;
+  border-radius: 12px;
+  background: var(--bg-card-solid);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-lg);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--text-soft);
+  white-space: nowrap;
+  animation: float 6s ease-in-out infinite;
+}
+
+.floating-badge svg {
+  color: var(--accent);
+  font-size: 0.95rem;
+}
+
+.fb-1 {
+  top: 6%;
+  left: -12%;
+  animation-delay: 0.2s;
+}
+
+.fb-2 {
+  top: 16%;
+  right: -13%;
+  animation-delay: 1s;
+}
+
+.fb-3 {
+  bottom: 20%;
+  left: -15%;
+  animation-delay: 1.8s;
+}
+
+.fb-4 {
+  top: 46%;
+  right: -14%;
+  animation-delay: 2.5s;
+}
+
+.hero-experience-pill {
+  position: absolute;
+  z-index: 4;
+  bottom: 1%;
+  right: 2%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border-radius: 16px;
+  background: var(--bg-card-solid);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-lg);
+  animation: float 8s ease-in-out infinite reverse;
+}
+
+.hero-experience-pill strong {
+  font-family: var(--font-heading);
+  font-size: 1.55rem;
+  font-weight: 700;
+  line-height: 1;
+  background: linear-gradient(120deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-experience-pill span {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  line-height: 1.35;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.hero-scroll {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  transition: color 0.2s ease;
+}
+
+.hero-scroll:hover {
+  color: var(--accent);
+}
+
+.scroll-line {
+  width: 1px;
+  height: 32px;
+  background: linear-gradient(var(--accent), transparent);
+}
+
+@media (max-width: 1024px) {
+  .fb-1 {
+    left: -6%;
+  }
+
+  .fb-3 {
+    left: -8%;
+  }
+
+  .fb-2,
+  .fb-4 {
+    right: -7%;
+  }
+}
+
+@media (max-width: 960px) {
+  .hero {
+    padding: 122px 0 76px;
+    min-height: auto;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 64px;
+  }
+
+  .hero-content {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .hero-subtitle {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-actions,
+  .hero-socials,
+  .hero-stats {
+    justify-content: center;
+  }
+
+  .hero-stats {
+    margin: 0 auto;
+  }
+
+  .hero-scroll {
+    display: none;
+  }
+
+  .hero-photo-wrap {
+    width: min(320px, 68vw);
+  }
+}
+
+@media (max-width: 560px) {
+  .hero {
+    padding-top: 108px;
+  }
+
+  .hero-title {
+    font-size: clamp(2.05rem, 10.5vw, 2.6rem);
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-socials-divider {
+    display: none;
+  }
+
+  .hero-email {
+    width: 100%;
+    justify-content: center;
+    margin-top: 4px;
+  }
+
+  .hero-stats {
+    gap: 22px;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .hero-stat-value {
+    font-size: 1.45rem;
+  }
+
+  .hero-stat-label {
+    font-size: 0.72rem;
+  }
+
+  .hero-photo-wrap {
+    width: min(265px, 70vw);
+  }
+
+  .floating-badge {
+    padding: 7px 10px;
+    font-size: 0.68rem;
+  }
+
+  .fb-1 {
+    top: 2%;
+    left: -7%;
+  }
+
+  .fb-2 {
+    top: 10%;
+    right: -8%;
+  }
+
+  .fb-3 {
+    bottom: 19%;
+    left: -8%;
+  }
+
+  .fb-4 {
+    top: 47%;
+    right: -9%;
+  }
+
+  .hero-experience-pill {
+    bottom: -4%;
+    right: 0;
+    padding: 9px 12px;
+  }
+
+  .hero-experience-pill strong {
+    font-size: 1.3rem;
+  }
+}

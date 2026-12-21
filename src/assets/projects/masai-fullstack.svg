@@ -1,0 +1,93 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#06131A"/>
+      <stop offset="1" stop-color="#0B1B2A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#34D399"/>
+      <stop offset="1" stop-color="#60A5FA"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="80"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="170" cy="130" r="190" fill="#34D399" fill-opacity="0.18" filter="url(#blur)"/>
+  <circle cx="1050" cy="640" r="220" fill="#60A5FA" fill-opacity="0.18" filter="url(#blur)"/>
+
+  <rect x="70" y="64" width="1060" height="622" rx="26" fill="#091823" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+  <rect x="70" y="64" width="1060" height="58" rx="26" fill="#FFFFFF" fill-opacity="0.04"/>
+  <circle cx="108" cy="93" r="7" fill="#F87171"/>
+  <circle cx="132" cy="93" r="7" fill="#FBBF24"/>
+  <circle cx="156" cy="93" r="7" fill="#34D399"/>
+  <rect x="190" y="82" width="240" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="962" y="80" width="134" height="26" rx="13" fill="url(#accent)"/>
+
+  <text x="110" y="162" fill="#F8FAFC" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700">Full-Stack Web Applications</text>
+  <text x="110" y="190" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="14">End-to-end products with auth, CRUD, REST APIs &amp; responsive UI</text>
+
+  <!-- Code editor -->
+  <rect x="110" y="220" width="500" height="330" rx="18" fill="#08111C" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <rect x="110" y="220" width="500" height="42" rx="18" fill="#FFFFFF" fill-opacity="0.04"/>
+  <circle cx="136" cy="241" r="5" fill="#F87171"/><circle cx="154" cy="241" r="5" fill="#FBBF24"/><circle cx="172" cy="241" r="5" fill="#34D399"/>
+  <rect x="202" y="231" width="84" height="20" rx="10" fill="#34D399" fill-opacity="0.16"/>
+  <text x="216" y="245" fill="#6EE7B7" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">server.js</text>
+  <rect x="296" y="231" width="80" height="20" rx="10" fill="#FFFFFF" fill-opacity="0.06"/>
+  <text x="310" y="245" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="11">App.jsx</text>
+
+  <g font-family="JetBrains Mono, monospace" font-size="14">
+    <text x="136" y="298" fill="#C4B5FD">import</text><text x="204" y="298" fill="#F8FAFC">express</text><text x="282" y="298" fill="#C4B5FD">from</text><text x="326" y="298" fill="#6EE7B7">'express'</text>
+    <text x="136" y="330" fill="#C4B5FD">import</text><text x="204" y="330" fill="#F8FAFC">{ auth }</text><text x="296" y="330" fill="#C4B5FD">from</text><text x="340" y="330" fill="#6EE7B7">'./middleware'</text>
+    <text x="136" y="374" fill="#60A5FA">app</text><text x="176" y="374" fill="#F8FAFC">.</text><text x="188" y="374" fill="#34D399">post</text><text x="230" y="374" fill="#FBBF24">('/api/orders'</text><text x="352" y="374" fill="#F8FAFC">, auth,</text>
+    <text x="176" y="404" fill="#F8FAFC">createOrder</text><text x="290" y="404" fill="#F8FAFC">)</text>
+    <text x="136" y="448" fill="#60A5FA">app</text><text x="176" y="448" fill="#F8FAFC">.</text><text x="188" y="448" fill="#34D399">get</text><text x="220" y="448" fill="#FBBF24">('/api/products'</text><text x="362" y="448" fill="#F8FAFC">,</text>
+    <text x="176" y="478" fill="#F8FAFC">listProducts</text><text x="310" y="478" fill="#F8FAFC">)</text>
+    <text x="136" y="522" fill="#C4B5FD">await</text><text x="190" y="522" fill="#60A5FA">db</text><text x="220" y="522" fill="#F8FAFC">.</text><text x="232" y="522" fill="#34D399">connect</text><text x="298" y="522" fill="#F8FAFC">()</text>
+  </g>
+
+  <!-- Preview card -->
+  <rect x="634" y="220" width="466" height="330" rx="18" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <rect x="658" y="244" width="418" height="40" rx="12" fill="#FFFFFF" fill-opacity="0.05"/>
+  <circle cx="682" cy="264" r="5" fill="#34D399"/><circle cx="700" cy="264" r="5" fill="#60A5FA"/><circle cx="718" cy="264" r="5" fill="#A78BFA"/>
+  <rect x="742" y="254" width="180" height="20" rx="10" fill="#FFFFFF" fill-opacity="0.08"/>
+  <text x="760" y="268" fill="#CBD5E1" font-family="Inter, system-ui, sans-serif" font-size="11">shopflow.app/dashboard</text>
+  <rect x="658" y="302" width="132" height="108" rx="14" fill="#34D399" fill-opacity="0.12"/>
+  <text x="674" y="330" fill="#6EE7B7" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">Products</text>
+  <text x="674" y="364" fill="#F8FAFC" font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="700">240</text>
+  <rect x="674" y="380" width="82" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.2"/>
+  <rect x="806" y="302" width="130" height="108" rx="14" fill="#60A5FA" fill-opacity="0.12"/>
+  <text x="822" y="330" fill="#93C5FD" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">Orders</text>
+  <text x="822" y="364" fill="#F8FAFC" font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="700">1.2k</text>
+  <rect x="822" y="380" width="80" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.2"/>
+  <rect x="952" y="302" width="124" height="108" rx="14" fill="#A78BFA" fill-opacity="0.12"/>
+  <text x="968" y="330" fill="#C4B5FD" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">Users</text>
+  <text x="968" y="364" fill="#F8FAFC" font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="700">318</text>
+  <rect x="968" y="380" width="74" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.2"/>
+  <rect x="658" y="428" width="418" height="98" rx="14" fill="#FFFFFF" fill-opacity="0.04"/>
+  <rect x="678" y="448" width="120" height="10" rx="5" fill="#F8FAFC" fill-opacity="0.6"/>
+  <rect x="678" y="470" width="360" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.1"/>
+  <rect x="678" y="470" width="256" height="8" rx="4" fill="#34D399"/>
+  <rect x="678" y="492" width="300" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.1"/>
+  <rect x="678" y="492" width="180" height="8" rx="4" fill="#60A5FA"/>
+
+  <!-- Bottom chips -->
+  <g font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="500" fill="#CBD5E1">
+    <rect x="110" y="580" width="130" height="54" rx="14" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="136" cy="607" r="7" fill="#34D399"/><text x="152" y="612">Auth</text>
+    <rect x="254" y="580" width="130" height="54" rx="14" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="280" cy="607" r="7" fill="#60A5FA"/><text x="296" y="612">CRUD</text>
+    <rect x="398" y="580" width="170" height="54" rx="14" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="424" cy="607" r="7" fill="#A78BFA"/><text x="440" y="612">REST APIs</text>
+    <rect x="582" y="580" width="176" height="54" rx="14" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="608" cy="607" r="7" fill="#FBBF24"/><text x="624" y="612">MongoDB</text>
+    <rect x="772" y="580" width="190" height="54" rx="14" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="798" cy="607" r="7" fill="#34D399"/><text x="814" y="612">Deployment</text>
+    <rect x="976" y="580" width="124" height="54" rx="14" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="1002" cy="607" r="7" fill="#60A5FA"/><text x="1018" y="612">React</text>
+  </g>
+</svg>

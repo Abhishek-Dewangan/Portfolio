@@ -1,0 +1,88 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D0B1F"/>
+      <stop offset="1" stop-color="#101A2E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="chart" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#A78BFA" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="80"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="180" cy="130" r="190" fill="#A78BFA" fill-opacity="0.20" filter="url(#blur)"/>
+  <circle cx="1050" cy="630" r="220" fill="#22D3EE" fill-opacity="0.16" filter="url(#blur)"/>
+
+  <rect x="70" y="64" width="1060" height="622" rx="26" fill="#0E1024" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+  <rect x="70" y="64" width="1060" height="58" rx="26" fill="#FFFFFF" fill-opacity="0.04"/>
+  <circle cx="108" cy="93" r="7" fill="#F87171"/>
+  <circle cx="132" cy="93" r="7" fill="#FBBF24"/>
+  <circle cx="156" cy="93" r="7" fill="#34D399"/>
+  <rect x="190" y="82" width="240" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="952" y="80" width="144" height="26" rx="13" fill="url(#accent)"/>
+
+  <text x="110" y="162" fill="#F8FAFC" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700">Dynamic Pricing Engine</text>
+  <text x="110" y="190" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="14">AI-powered pricing decisions from live demand &amp; inventory signals</text>
+  <rect x="990" y="146" width="106" height="32" rx="16" fill="#A78BFA" fill-opacity="0.18"/>
+  <text x="1008" y="167" fill="#C4B5FD" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600">✦ AI Engine</text>
+
+  <!-- Recommendation card -->
+  <rect x="110" y="216" width="464" height="242" rx="18" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <text x="136" y="254" fill="#F1F5F9" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600">Price recommendation</text>
+  <rect x="136" y="278" width="60" height="60" rx="14" fill="#A78BFA" fill-opacity="0.2"/>
+  <rect x="152" y="294" width="28" height="28" rx="8" fill="#A78BFA" fill-opacity="0.65"/>
+  <rect x="212" y="288" width="150" height="10" rx="5" fill="#F8FAFC" fill-opacity="0.75"/>
+  <rect x="212" y="308" width="100" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.25"/>
+  <rect x="410" y="284" width="140" height="30" rx="15" fill="#34D399" fill-opacity="0.16"/>
+  <text x="426" y="304" fill="#6EE7B7" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600">Stock movement ↑</text>
+
+  <text x="136" y="388" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="12">Current price</text>
+  <text x="136" y="420" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="600" text-decoration="line-through">₹1,299</text>
+  <path d="M246 400 H282 M274 392 L284 400 L274 408" stroke="#94A3B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="310" y="388" fill="#C4B5FD" font-family="Inter, system-ui, sans-serif" font-size="12">Recommended</text>
+  <text x="310" y="424" fill="#F8FAFC" font-family="Inter, system-ui, sans-serif" font-size="34" font-weight="700">₹1,199</text>
+  <rect x="452" y="400" width="96" height="26" rx="13" fill="#22D3EE" fill-opacity="0.16"/>
+  <text x="470" y="418" fill="#67E8F9" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600">-7.7%</text>
+
+  <!-- Chart card -->
+  <rect x="598" y="216" width="502" height="242" rx="18" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <text x="624" y="254" fill="#F1F5F9" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600">Sales velocity vs demand</text>
+  <rect x="996" y="234" width="78" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.07"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.07">
+    <line x1="624" y1="300" x2="1074" y2="300"/>
+    <line x1="624" y1="346" x2="1074" y2="346"/>
+    <line x1="624" y1="392" x2="1074" y2="392"/>
+  </g>
+  <path d="M624 410 L624 386 C668 380 690 338 730 350 C770 362 790 314 832 300 C874 286 892 328 934 312 C976 296 1002 264 1040 276 C1058 282 1066 270 1074 262 L1074 410 Z" fill="url(#chart)"/>
+  <path d="M624 386 C668 380 690 338 730 350 C770 362 790 314 832 300 C874 286 892 328 934 312 C976 296 1002 264 1040 276 C1058 282 1066 270 1074 262" stroke="#A78BFA" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="934" cy="312" r="7" fill="#0E1024" stroke="#22D3EE" stroke-width="4"/>
+
+  <!-- Signals row -->
+  <g font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="500" fill="#CBD5E1">
+    <rect x="110" y="482" width="236" height="70" rx="14" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="142" cy="517" r="12" fill="#A78BFA" fill-opacity="0.2"/><circle cx="142" cy="517" r="4" fill="#A78BFA"/><text x="166" y="522">Sales velocity</text>
+    <rect x="362" y="482" width="236" height="70" rx="14" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="394" cy="517" r="12" fill="#22D3EE" fill-opacity="0.2"/><circle cx="394" cy="517" r="4" fill="#22D3EE"/><text x="418" y="522">Inventory levels</text>
+    <rect x="614" y="482" width="236" height="70" rx="14" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="646" cy="517" r="12" fill="#34D399" fill-opacity="0.2"/><circle cx="646" cy="517" r="4" fill="#34D399"/><text x="670" y="522">Demand patterns</text>
+    <rect x="866" y="482" width="234" height="70" rx="14" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="898" cy="517" r="12" fill="#FBBF24" fill-opacity="0.2"/><circle cx="898" cy="517" r="4" fill="#FBBF24"/><text x="922" y="522">Pricing rules</text>
+  </g>
+
+  <rect x="110" y="576" width="990" height="74" rx="18" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <text x="136" y="608" fill="#F1F5F9" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600">Automated pricing decisions</text>
+  <text x="136" y="632" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13">Optimize stock movement · Reduce manual intervention · Configurable guardrails</text>
+  <rect x="924" y="596" width="152" height="34" rx="17" fill="url(#accent)"/>
+  <text x="952" y="618" fill="#0D0B1F" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">Auto-apply ON</text>
+</svg>

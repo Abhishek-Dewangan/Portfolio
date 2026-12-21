@@ -1,74 +1,68 @@
-<h2 align="center">
-  Portfolio Website - v2.0<br/>
-  <a href="https://abhishekdewanganportfolio.netlify.app/" target="_blank">Abhishek.teck</a>
-</h2>
-<!-- <div align="center">
-  <img alt="Demo" src="./Images/readme-img1.png" />
-</div> -->
+# Abhishek Dewangan — Portfolio
 
-<br/>
+A modern, responsive personal portfolio for **Abhishek Dewangan**, Software Engineer specializing in backend engineering, cloud infrastructure, and GenAI.
 
-<h3 align='center'>
+## Highlights
 
-[![forthebadge](https://forthebadge.com/images/badges/built-with-love.svg)](https://forthebadge.com) &nbsp;
-[![forthebadge](https://forthebadge.com/images/badges/made-with-javascript.svg)](https://forthebadge.com) &nbsp;
-[![forthebadge](https://forthebadge.com/images/badges/open-source.svg)](https://forthebadge.com) &nbsp;
-![GitHub Repo stars](https://img.shields.io/github/stars/soumyajit4419/Portfolio?color=red&logo=github&style=for-the-badge) &nbsp;
-![GitHub forks](https://img.shields.io/github/forks/soumyajit4419/Portfolio?color=red&logo=github&style=for-the-badge)
+- Fresh dark/light theme with persistent preference
+- Modern responsive layout with subtle scroll reveals and animations
+- Content driven from a single data file (`src/data/portfolio.js`)
+- Experience, skills, company projects, and education updated from the latest resume
+- Working contact form powered by EmailJS
+- Resume button always opens the latest resume from Google Drive
 
-</h3>
+## Tech Stack
 
-<h3 align="center">
-    🔹
-    <a href="https://github.com/callmeabhi1997/Portfolio/issues">Report Bug</a> &nbsp; &nbsp;
-    🔹
-    <a href="https://github.com/callmeabhi1997/Portfolio/issues">Request Feature</a>
-</h3>
-
-## TL;DR
-
-You can fork this repo to modify and make changes of your own. Please give me proper credit by linking back to [callmeabhi1997](https://github.com/callmeabhi1997/Portfolio). Thanks!
-
-## Built With
-
-My personal portfolio <a href="https://statuesque-horse-9fbb71.netlify.app/" target="_blank">Abhishek.tech</a> which features some of my github projects as well as my resume and technical skills.<br/>
-
-This project was built using these technologies.
-
-- React.js
-- Node.js
-- Express.js
-- CSS3
-- VsCode
-- Netlify
-
-## Features
-
-**📖 Multi-Page Layout**
-
-**🎨 Styled with React-Bootstrap and Css with easy to customize colors**
-
-**📱 Fully Responsive**
+- React 18
+- Vite
+- Vanilla CSS with custom properties
+- React Icons
+- EmailJS (`emailjs-com`)
 
 ## Getting Started
 
-Clone down this repository. You will need `node.js` and `git` installed globally on your machine.
+Requires Node.js 22+ (pinned in `.nvmrc` — run `nvm use` if you use nvm).
 
-## 🛠 Installation and Setup Instructions
+```bash
+npm install
+cp .env.example .env
+```
 
-1. Installation: `npm install`
+Fill in the EmailJS credentials in `.env`:
 
-2. In the project directory, you can run: `npm start`
+```bash
+VITE_EMAILJS_SERVICE_ID=your_service_id
+VITE_EMAILJS_TEMPLATE_ID=your_template_id
+VITE_EMAILJS_PUBLIC_KEY=your_public_key
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
-The page will reload if you make edits.
+Then start the app:
 
-## Usage Instructions
+```bash
+npm run dev
+```
 
-Open the project folder and Navigate to `/src/components/`. <br/>
-You will find all the components used and you can edit your information accordingly.
+The app runs at [http://localhost:5173](http://localhost:5173).
 
-### Show your support
+> `.env` is git-ignored. Only `.env.example` is committed. Vite inlines `VITE_*` values into the production bundle at build time, so never put private server-side secrets in these variables. The EmailJS public key is safe to expose in client-side code.
 
-Give a ⭐ if you like this website!
+## Build
+
+```bash
+npm run build     # outputs to build/
+npm run preview   # preview the production build locally
+```
+
+## Project Structure
+
+```
+src/
+├── assets/            # Images, project covers, and resume
+├── components/        # Section components + styles
+├── data/portfolio.js  # All portfolio content (EmailJS config read from env)
+├── App.js
+├── index.css          # Global theme tokens & shared styles
+└── index.js
+```
+
+To update content, edit `src/data/portfolio.js`. The resume link is configured via `profile.resumeUrl` in that file and points to Google Drive.
