@@ -53,6 +53,23 @@ npm run build     # outputs to build/
 npm run preview   # preview the production build locally
 ```
 
+## Deployment
+
+A GitHub Actions workflow (`.github/workflows/deploy.yml`) builds the site and deploys it to Netlify:
+
+- **Pull requests** to `master` run the build only (CI check).
+- **Pushes to `master`** and **manual runs** (Actions → "Build and Deploy to Netlify" → Run workflow) build and deploy to production.
+
+Add these repository secrets in GitHub (**Settings → Secrets and variables → Actions**):
+
+| Secret | Where to find it |
+|---|---|
+| `NETLIFY_AUTH_TOKEN` | Netlify → User settings → Applications → Personal access tokens |
+| `NETLIFY_SITE_ID` | Netlify → Site configuration → General → Site details → Site ID |
+| `VITE_EMAILJS_SERVICE_ID` | EmailJS dashboard / `.env` |
+| `VITE_EMAILJS_TEMPLATE_ID` | EmailJS dashboard / `.env` |
+| `VITE_EMAILJS_PUBLIC_KEY` | EmailJS dashboard / `.env` |
+
 ## Project Structure
 
 ```
